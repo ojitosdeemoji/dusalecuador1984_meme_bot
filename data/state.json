@@ -3493,6 +3493,34 @@
       "quotes": 0,
       "score": 0.0,
       "metrics_updated_at": "2026-11-28T13:57:36.095106+00:00"
+    },
+    {
+      "phrase_hash": "80cb62006f00d5bdb34313040f782d66fe5f2d759ae88deaec74d3ea12cd795f",
+      "image_hash": "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
+      "uri": "at://did:plc:rt3iouw4aulgxopixuk32qbx/app.bsky.feed.post/3n3ffimbozz2z",
+      "cid": "bafyreieragh6otrlt3ntnpq2hmcy6nx4yky4ojy7ue3dim6uyggm4eiep4",
+      "post_url": "https://bsky.app/profile/dusalecuador.bsky.social/post/3n3ffimbozz2z",
+      "published_at": "2026-11-28T19:05:45.902435+00:00",
+      "source_type": "local_fallback",
+      "source_file": "a.jpg",
+      "source_author": "archivo_local",
+      "source_tweet_url": "",
+      "source_tweet_id": "",
+      "fallback_activated": true,
+      "decision_mode": "exploitation",
+      "learning_phase": "Fase 3: Equilibrio Generativo",
+      "generation_method": "verbatim_extract",
+      "is_markov": false,
+      "phrase_text": "Aparte de las notas muy breves, lo corriente era dictárselo todo al hablescribe, totalmente inadecuado para las circunstancias actuales.",
+      "lines_count": 2,
+      "text_position": "top_and_bottom",
+      "aspect_ratio": 1.5,
+      "approx_luminosity": 106.86,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "score": 0.0
     }
   ],
   "used_phrase_hashes": [
@@ -3616,7 +3644,8 @@
     "fafd1476579c32d40b87ce89aa15de6d9f9e42179a3c6fcdecad9ab962bc5859",
     "8e43b05e222b6954c0a215668e2e340ee79922f392e9eb76349bfa6f60c9b204",
     "2784aa0370ecb2d461fbd3a5aea313ad34beeaecba3a28cddf553f4522f2ae76",
-    "7fb16f409419fbd853efaf6259456360d352de0090a0dda01d66db68ca1623a1"
+    "7fb16f409419fbd853efaf6259456360d352de0090a0dda01d66db68ca1623a1",
+    "80cb62006f00d5bdb34313040f782d66fe5f2d759ae88deaec74d3ea12cd795f"
   ],
   "used_image_hashes": [
     "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
