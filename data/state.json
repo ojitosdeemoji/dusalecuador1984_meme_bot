@@ -3551,6 +3551,34 @@
       "quotes": 0,
       "score": 0.0,
       "metrics_updated_at": "2026-11-29T13:59:28.833208+00:00"
+    },
+    {
+      "phrase_hash": "0582d868030649038da6cc9ac73815bbcf98c423f4f09c9fa867106b4e71114d",
+      "image_hash": "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
+      "uri": "at://did:plc:rt3iouw4aulgxopixuk32qbx/app.bsky.feed.post/3n3hxghfluv24",
+      "cid": "bafyreidh2kd2kxhmunjdooipyf4oleam2loszvycthca7uqet6mzrcp3gm",
+      "post_url": "https://bsky.app/profile/dusalecuador.bsky.social/post/3n3hxghfluv24",
+      "published_at": "2026-11-29T19:32:00.424100+00:00",
+      "source_type": "local_fallback",
+      "source_file": "a.jpg",
+      "source_author": "archivo_local",
+      "source_tweet_url": "",
+      "source_tweet_id": "",
+      "fallback_activated": true,
+      "decision_mode": "exploitation",
+      "learning_phase": "Fase 3: Equilibrio Generativo",
+      "generation_method": "verbatim_extract",
+      "is_markov": false,
+      "phrase_text": "En los intest inos se le había producido un ruido que podía delatarle.",
+      "lines_count": 2,
+      "text_position": "top_and_bottom",
+      "aspect_ratio": 1.5,
+      "approx_luminosity": 106.86,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "score": 0.0
     }
   ],
   "used_phrase_hashes": [
@@ -3676,7 +3704,8 @@
     "2784aa0370ecb2d461fbd3a5aea313ad34beeaecba3a28cddf553f4522f2ae76",
     "7fb16f409419fbd853efaf6259456360d352de0090a0dda01d66db68ca1623a1",
     "80cb62006f00d5bdb34313040f782d66fe5f2d759ae88deaec74d3ea12cd795f",
-    "edf028d441a95f3a5dff4d1c3e68f6a44e5ff806e14737cb2dbd4e4e44c9781c"
+    "edf028d441a95f3a5dff4d1c3e68f6a44e5ff806e14737cb2dbd4e4e44c9781c",
+    "0582d868030649038da6cc9ac73815bbcf98c423f4f09c9fa867106b4e71114d"
   ],
   "used_image_hashes": [
     "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
