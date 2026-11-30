@@ -3579,6 +3579,34 @@
       "replies": 0,
       "quotes": 0,
       "score": 0.0
+    },
+    {
+      "phrase_hash": "840278a1a8e9ded468c93ed2862e77338409c5eb921504508ef88ec5a096bef4",
+      "image_hash": "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
+      "uri": "at://did:plc:rt3iouw4aulgxopixuk32qbx/app.bsky.feed.post/3n3iv7d4gdt26",
+      "cid": "bafyreidjsbafjnw5uxljswzhhypagnkagn3fqxa6ylhekfeqnm7xvkj65e",
+      "post_url": "https://bsky.app/profile/dusalecuador.bsky.social/post/3n3iv7d4gdt26",
+      "published_at": "2026-11-30T04:24:53.266963+00:00",
+      "source_type": "local_fallback",
+      "source_file": "a.jpg",
+      "source_author": "archivo_local",
+      "source_tweet_url": "",
+      "source_tweet_id": "",
+      "fallback_activated": true,
+      "decision_mode": "exploration",
+      "learning_phase": "Fase 3: Equilibrio Generativo",
+      "generation_method": "markov_chain",
+      "is_markov": true,
+      "phrase_text": "Su corazón dio un penetrante silbido.",
+      "lines_count": 2,
+      "text_position": "top_and_bottom",
+      "aspect_ratio": 1.5,
+      "approx_luminosity": 106.86,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "score": 0.0
     }
   ],
   "used_phrase_hashes": [
@@ -3705,7 +3733,8 @@
     "7fb16f409419fbd853efaf6259456360d352de0090a0dda01d66db68ca1623a1",
     "80cb62006f00d5bdb34313040f782d66fe5f2d759ae88deaec74d3ea12cd795f",
     "edf028d441a95f3a5dff4d1c3e68f6a44e5ff806e14737cb2dbd4e4e44c9781c",
-    "0582d868030649038da6cc9ac73815bbcf98c423f4f09c9fa867106b4e71114d"
+    "0582d868030649038da6cc9ac73815bbcf98c423f4f09c9fa867106b4e71114d",
+    "840278a1a8e9ded468c93ed2862e77338409c5eb921504508ef88ec5a096bef4"
   ],
   "used_image_hashes": [
     "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
