@@ -3609,6 +3609,34 @@
       "quotes": 0,
       "score": 0.0,
       "metrics_updated_at": "2026-11-30T16:39:42.933419+00:00"
+    },
+    {
+      "phrase_hash": "dce5cfaaf62c5b17247545385977d5a559207710b18561b1ea0630300de4cd66",
+      "image_hash": "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
+      "uri": "at://did:plc:rt3iouw4aulgxopixuk32qbx/app.bsky.feed.post/3n3kxqhczqr2i",
+      "cid": "bafyreiezothsqpidvkoxt4wrb2yzuzp3qfdmq55otcuol6ngi4635x56be",
+      "post_url": "https://bsky.app/profile/dusalecuador.bsky.social/post/3n3kxqhczqr2i",
+      "published_at": "2026-12-01T00:15:35.082227+00:00",
+      "source_type": "local_fallback",
+      "source_file": "a.jpg",
+      "source_author": "archivo_local",
+      "source_tweet_url": "",
+      "source_tweet_id": "",
+      "fallback_activated": true,
+      "decision_mode": "exploitation",
+      "learning_phase": "Fase 3: Equilibrio Generativo",
+      "generation_method": "verbatim_extract",
+      "is_markov": false,
+      "phrase_text": "El acto trascendental, de cisivo, era marcar el papel.",
+      "lines_count": 2,
+      "text_position": "top_and_bottom",
+      "aspect_ratio": 1.5,
+      "approx_luminosity": 106.86,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "score": 0.0
     }
   ],
   "used_phrase_hashes": [
@@ -3736,7 +3764,8 @@
     "80cb62006f00d5bdb34313040f782d66fe5f2d759ae88deaec74d3ea12cd795f",
     "edf028d441a95f3a5dff4d1c3e68f6a44e5ff806e14737cb2dbd4e4e44c9781c",
     "0582d868030649038da6cc9ac73815bbcf98c423f4f09c9fa867106b4e71114d",
-    "840278a1a8e9ded468c93ed2862e77338409c5eb921504508ef88ec5a096bef4"
+    "840278a1a8e9ded468c93ed2862e77338409c5eb921504508ef88ec5a096bef4",
+    "dce5cfaaf62c5b17247545385977d5a559207710b18561b1ea0630300de4cd66"
   ],
   "used_image_hashes": [
     "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
