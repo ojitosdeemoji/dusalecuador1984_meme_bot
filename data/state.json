@@ -3667,6 +3667,34 @@
       "quotes": 0,
       "score": 0.0,
       "metrics_updated_at": "2026-12-03T04:41:33.588460+00:00"
+    },
+    {
+      "phrase_hash": "232e6a4eda07743be47d892ae907229df67cd948fe242cf69acfa634f6b3f010",
+      "image_hash": "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
+      "uri": "at://did:plc:rt3iouw4aulgxopixuk32qbx/app.bsky.feed.post/3n3rflpe3d52m",
+      "cid": "bafyreicnwcei6ahmhtywvww75rtrcoiniynj7axivh5cdyweavngldih34",
+      "post_url": "https://bsky.app/profile/dusalecuador.bsky.social/post/3n3rflpe3d52m",
+      "published_at": "2026-12-03T13:39:26.585563+00:00",
+      "source_type": "local_fallback",
+      "source_file": "a.jpg",
+      "source_author": "archivo_local",
+      "source_tweet_url": "",
+      "source_tweet_id": "",
+      "fallback_activated": true,
+      "decision_mode": "exploitation",
+      "learning_phase": "Fase 3: Equilibrio Generativo",
+      "generation_method": "verbatim_extract",
+      "is_markov": false,
+      "phrase_text": "En una letra pequeña e inhábil escribió: 4 de abril de 1984 Se echó hacia atrás en la silla.",
+      "lines_count": 2,
+      "text_position": "top_and_bottom",
+      "aspect_ratio": 1.5,
+      "approx_luminosity": 106.86,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "score": 0.0
     }
   ],
   "used_phrase_hashes": [
@@ -3796,7 +3824,8 @@
     "0582d868030649038da6cc9ac73815bbcf98c423f4f09c9fa867106b4e71114d",
     "840278a1a8e9ded468c93ed2862e77338409c5eb921504508ef88ec5a096bef4",
     "dce5cfaaf62c5b17247545385977d5a559207710b18561b1ea0630300de4cd66",
-    "96d3626c9b597e64a365836616d80a4bb9e98fd4b80a843b761e78f41338a3a3"
+    "96d3626c9b597e64a365836616d80a4bb9e98fd4b80a843b761e78f41338a3a3",
+    "232e6a4eda07743be47d892ae907229df67cd948fe242cf69acfa634f6b3f010"
   ],
   "used_image_hashes": [
     "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
