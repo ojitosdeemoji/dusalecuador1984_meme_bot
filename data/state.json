@@ -3724,6 +3724,34 @@
       "replies": 0,
       "quotes": 0,
       "score": 0.0
+    },
+    {
+      "phrase_hash": "ed03dd5b86e4f8f25b693d37c919f514d1faf25fd5404d18d825c1b5dab93e39",
+      "image_hash": "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
+      "uri": "at://did:plc:rt3iouw4aulgxopixuk32qbx/app.bsky.feed.post/3n3uleei4n62q",
+      "cid": "bafyreibtsf2424gmdf65swnqbcfrkmi6kcpmterd3jxvmdr3mjqliqtlam",
+      "post_url": "https://bsky.app/profile/dusalecuador.bsky.social/post/3n3uleei4n62q",
+      "published_at": "2026-12-04T20:00:42.017760+00:00",
+      "source_type": "local_fallback",
+      "source_file": "a.jpg",
+      "source_author": "archivo_local",
+      "source_tweet_url": "",
+      "source_tweet_id": "",
+      "fallback_activated": true,
+      "decision_mode": "exploitation",
+      "learning_phase": "Fase 3: Equilibrio Generativo",
+      "generation_method": "verbatim_extract",
+      "is_markov": false,
+      "phrase_text": "Lo primero que no sabía con certeza era si aquel era, de verdad, el año 1984.",
+      "lines_count": 2,
+      "text_position": "top_and_bottom",
+      "aspect_ratio": 1.5,
+      "approx_luminosity": 106.86,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "score": 0.0
     }
   ],
   "used_phrase_hashes": [
@@ -3855,7 +3883,8 @@
     "dce5cfaaf62c5b17247545385977d5a559207710b18561b1ea0630300de4cd66",
     "96d3626c9b597e64a365836616d80a4bb9e98fd4b80a843b761e78f41338a3a3",
     "232e6a4eda07743be47d892ae907229df67cd948fe242cf69acfa634f6b3f010",
-    "9c017f70728e6c60fbdebb1945459079237777898fd5cc443bb3ee06be9aa83f"
+    "9c017f70728e6c60fbdebb1945459079237777898fd5cc443bb3ee06be9aa83f",
+    "ed03dd5b86e4f8f25b693d37c919f514d1faf25fd5404d18d825c1b5dab93e39"
   ],
   "used_image_hashes": [
     "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
