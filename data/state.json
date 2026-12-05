@@ -3783,6 +3783,34 @@
       "quotes": 0,
       "score": 0.0,
       "metrics_updated_at": "2026-12-05T14:03:59.723349+00:00"
+    },
+    {
+      "phrase_hash": "26744c55000df6ee7ca05e971715e5e906de65978c753d7565a0d8aee88add87",
+      "image_hash": "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
+      "uri": "at://did:plc:rt3iouw4aulgxopixuk32qbx/app.bsky.feed.post/3n3wztgjftg2z",
+      "cid": "bafyreihkbwyum36g5twkrjn5pqp5sqey6hx2s26dynqizc7dnrxqiia26u",
+      "post_url": "https://bsky.app/profile/dusalecuador.bsky.social/post/3n3wztgjftg2z",
+      "published_at": "2026-12-05T19:24:59.257848+00:00",
+      "source_type": "local_fallback",
+      "source_file": "a.jpg",
+      "source_author": "archivo_local",
+      "source_tweet_url": "",
+      "source_tweet_id": "",
+      "fallback_activated": true,
+      "decision_mode": "exploration",
+      "learning_phase": "Fase 3: Equilibrio Generativo",
+      "generation_method": "verbatim_extract",
+      "is_markov": false,
+      "phrase_text": "Y se le ocurrió de pronto preguntarse: ¿Para qué estaba escribiendo él este diario?",
+      "lines_count": 2,
+      "text_position": "top_and_bottom",
+      "aspect_ratio": 1.5,
+      "approx_luminosity": 106.86,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "score": 0.0
     }
   ],
   "used_phrase_hashes": [
@@ -3916,7 +3944,8 @@
     "232e6a4eda07743be47d892ae907229df67cd948fe242cf69acfa634f6b3f010",
     "9c017f70728e6c60fbdebb1945459079237777898fd5cc443bb3ee06be9aa83f",
     "ed03dd5b86e4f8f25b693d37c919f514d1faf25fd5404d18d825c1b5dab93e39",
-    "f1b90c1054eff46ff9c2c9070c378ce6880c25b6f368e746939f2b3e4e063054"
+    "f1b90c1054eff46ff9c2c9070c378ce6880c25b6f368e746939f2b3e4e063054",
+    "26744c55000df6ee7ca05e971715e5e906de65978c753d7565a0d8aee88add87"
   ],
   "used_image_hashes": [
     "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
