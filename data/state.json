@@ -3841,6 +3841,34 @@
       "quotes": 0,
       "score": 0.0,
       "metrics_updated_at": "2026-12-06T14:14:19.236268+00:00"
+    },
+    {
+      "phrase_hash": "ef9f96356643a59286238feb00e44b222af71de204a4cf4bcbbd19e5443c251d",
+      "image_hash": "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
+      "uri": "at://did:plc:rt3iouw4aulgxopixuk32qbx/app.bsky.feed.post/3n3zkh37lem2w",
+      "cid": "bafyreicgzylw45wcuumlvazke2cf5kr22avoz25rqoyralauzr733cd5ee",
+      "post_url": "https://bsky.app/profile/dusalecuador.bsky.social/post/3n3zkh37lem2w",
+      "published_at": "2026-12-06T19:27:37.877818+00:00",
+      "source_type": "local_fallback",
+      "source_file": "a.jpg",
+      "source_author": "archivo_local",
+      "source_tweet_url": "",
+      "source_tweet_id": "",
+      "fallback_activated": true,
+      "decision_mode": "exploitation",
+      "learning_phase": "Fase 3: Equilibrio Generativo",
+      "generation_method": "verbatim_extract",
+      "is_markov": false,
+      "phrase_text": "Por primera vez comprendió la magnitud de lo que se proponía hacer.",
+      "lines_count": 2,
+      "text_position": "top_and_bottom",
+      "aspect_ratio": 1.5,
+      "approx_luminosity": 106.86,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "score": 0.0
     }
   ],
   "used_phrase_hashes": [
@@ -3976,7 +4004,8 @@
     "ed03dd5b86e4f8f25b693d37c919f514d1faf25fd5404d18d825c1b5dab93e39",
     "f1b90c1054eff46ff9c2c9070c378ce6880c25b6f368e746939f2b3e4e063054",
     "26744c55000df6ee7ca05e971715e5e906de65978c753d7565a0d8aee88add87",
-    "1eb367b56c5fcc26090175fa07a04ba8803c1d50263bd477e011ea20b401f30c"
+    "1eb367b56c5fcc26090175fa07a04ba8803c1d50263bd477e011ea20b401f30c",
+    "ef9f96356643a59286238feb00e44b222af71de204a4cf4bcbbd19e5443c251d"
   ],
   "used_image_hashes": [
     "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
