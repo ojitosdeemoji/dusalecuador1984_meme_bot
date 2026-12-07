@@ -121,9 +121,15 @@ async def main_async() -> None:
         action="store_true",
         help="Ejecuta el pipeline sin publicar y sin alterar state.json.",
     )
+    # NUEVO: Bandera para forzar el scraping y fallar si X no responde
+    parser.add_argument(
+        "--strict-x",
+        action="store_true",
+        help="Fuerza el scraping en X. Si falla, aborta el bot en lugar de usar el catálogo local.",
+    )
     args = parser.parse_args()
 
-    print(f"[BOT] Iniciando ciclo de ejecución. Modo Dry Run: {args.dry_run}")
+    print(f"[BOT] Iniciando ciclo de ejecución. Modo Dry Run: {args.dry_run} | Strict X: {args.strict_x}")
 
     state_file = ROOT_DIR / "data" / "state.json"
     pdf_file = ROOT_DIR / "data" / "corpus.pdf"
@@ -181,12 +187,26 @@ async def main_async() -> None:
     if x_user and x_token and x_ct0:
         db_path = ROOT_DIR / "accounts.db"
         try:
+            print(f"[X_SCRAPER] Inicializando pool de X para @{x_user}...")
             pool = await initialize_x_pool(db_path, x_user, x_token, x_ct0)
             is_active = await verify_x_account_status(pool, x_user)
             if not is_active:
+                print("[X_SCRAPER] Advertencia: La cuenta de X parece inactiva o las cookies expiraron.")
                 pool = None
-        except Exception:
+            else:
+                print("[X_SCRAPER] Cuenta de X verificada y lista para scrapear.")
+        except Exception as exc:
+            # FIX: Ahora imprimimos el error real en lugar de tragárnoslo
+            print(f"[X_SCRAPER] Error al inicializar twscrape: {exc}")
             pool = None
+    else:
+        print("[X_SCRAPER] Faltan credenciales en las variables de entorno (X_USERNAME, X_AUTH_TOKEN, X_CT0).")
+
+    # FIX: Si pedimos strict-x y el pool falló, abortamos la ejecución
+    if args.strict_x and not pool:
+        print("ERROR CRÍTICO: Se solicitó --strict-x, pero no se pudo inicializar el pool de X/Twitter.")
+        print("Abortando ejecución para evitar caer en el catálogo local.")
+        sys.exit(1)
 
     active_users = get_active_usernames(allowlist_file) if allowlist_file.exists() else []
 
@@ -197,7 +217,14 @@ async def main_async() -> None:
         used_hashes=used_images,
         local_images_dir=local_images_dir,
     )
+    
     print(f"[IMAGEN] Fuente seleccionada: {img_metadata['source_type']} (Hash: {img_hash[:12]}...)")
+    
+    # FIX: Si obtuvimos fallback local pero queríamos estrictamente X, abortamos
+    if args.strict_x and img_metadata.get("fallback_activated"):
+        print(f"ERROR CRÍTICO: Se solicitó --strict-x, pero se activó el fallback local.")
+        print(f"Motivo del fallo: {img_metadata.get('fallback_reason')}")
+        sys.exit(1)
 
     # 6. Renderizado con Pillow
     sanitized_image = load_and_sanitize_image(io.BytesIO(raw_img_bytes))
