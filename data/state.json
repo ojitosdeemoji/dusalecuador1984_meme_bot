@@ -3870,6 +3870,34 @@
       "quotes": 0,
       "score": 0.0,
       "metrics_updated_at": "2026-12-07T16:43:38.088922+00:00"
+    },
+    {
+      "phrase_hash": "883fd5fb0795a01e2372d24549cec7323c42e893008cfa88184bca39e2cdf4b3",
+      "image_hash": "bd7d1d9e8f7e02a44f81eb4b0f1b6c171d7b7c66c91a894d6e1144371b2a3752",
+      "uri": "at://did:plc:rt3iouw4aulgxopixuk32qbx/app.bsky.feed.post/3n445hz355t2r",
+      "cid": "bafyreihfjtpa4mictebzh5qd6ri5yu726wyqmieileexpshx7jme6sm4cy",
+      "post_url": "https://bsky.app/profile/dusalecuador.bsky.social/post/3n445hz355t2r",
+      "published_at": "2026-12-07T20:13:29.909650+00:00",
+      "source_type": "fxtwitter",
+      "source_file": "https://pbs.twimg.com/media/HY8u_f-X0AAhxzH.jpg?name=orig",
+      "source_author": "PresidenteKast",
+      "source_tweet_url": "",
+      "source_tweet_id": "2129972826145001813",
+      "fallback_activated": false,
+      "decision_mode": "exploitation",
+      "learning_phase": "Fase 3: Equilibrio Generativo",
+      "generation_method": "verbatim_extract",
+      "is_markov": false,
+      "phrase_text": "¿Cómo iba a comunicar con el futuro?",
+      "lines_count": 2,
+      "text_position": "top_and_bottom",
+      "aspect_ratio": 1.5,
+      "approx_luminosity": 101.28,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "score": 0.0
     }
   ],
   "used_phrase_hashes": [
@@ -4006,7 +4034,8 @@
     "f1b90c1054eff46ff9c2c9070c378ce6880c25b6f368e746939f2b3e4e063054",
     "26744c55000df6ee7ca05e971715e5e906de65978c753d7565a0d8aee88add87",
     "1eb367b56c5fcc26090175fa07a04ba8803c1d50263bd477e011ea20b401f30c",
-    "ef9f96356643a59286238feb00e44b222af71de204a4cf4bcbbd19e5443c251d"
+    "ef9f96356643a59286238feb00e44b222af71de204a4cf4bcbbd19e5443c251d",
+    "883fd5fb0795a01e2372d24549cec7323c42e893008cfa88184bca39e2cdf4b3"
   ],
   "used_image_hashes": [
     "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
@@ -4101,7 +4130,8 @@
     "74e4fc7130e3509fd0be4e51c4501f99c88c7820bc20f2dd58227e51535d147a",
     "7abb3e4e0fcc82e12319b46172a3266e59f8de9446d14aca6144e6b6498bbd58",
     "2a16f5d45c886b1925d5ea4dc66b187f93662619ac8e638a552b81ffb85bde7a",
-    "25da6d385fc4f996121019497997f24760c733dad4c6e429f630399cf58f18b8"
+    "25da6d385fc4f996121019497997f24760c733dad4c6e429f630399cf58f18b8",
+    "bd7d1d9e8f7e02a44f81eb4b0f1b6c171d7b7c66c91a894d6e1144371b2a3752"
   ],
   "last_metrics_refresh": "2026-12-07T16:43:38.088922+00:00"
 }
