@@ -60,10 +60,12 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.dry_run }}" = "false" ]; then
             echo "Ejecutando en MODO PRODUCCIÓN (publicación activa)..."
-            python scripts/run_bot.py
+            # AÑADIDO: --strict-x obliga a usar X o falla
+            python scripts/run_bot.py --strict-x
           else
             echo "Ejecutando en MODO SIMULACIÓN (dry-run)..."
-            python scripts/run_bot.py --dry-run
+            # AÑADIDO: --strict-x obliga a usar X o falla
+            python scripts/run_bot.py --dry-run --strict-x
           fi
 
       - name: Guardar estado actualizado en el repositorio
