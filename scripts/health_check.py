@@ -59,6 +59,15 @@ def evaluate_system_health(
     if not active_x_users:
         alerts.append("AVISO: No hay cuentas activas en la allowlist de X.")
 
+    # 6. NUEVO: Detector de imágenes repetidas en las últimas publicaciones
+    # Tomamos las últimas 6 publicaciones (equivalente a ~2 días a 3 posts diarios)
+    recent_posts = published[-6:]
+    recent_images = [p.get("image_hash") for p in recent_posts if p.get("image_hash")]
+    
+    # Si hay al menos 3 registros de imágenes y todas son idénticas, disparamos alerta
+    if len(recent_images) >= 3 and len(set(recent_images)) == 1:
+        alerts.append("ALERTA CRÍTICA: La misma imagen se ha repetido en las últimas publicaciones. Revisar catálogo local o fallos de twscrape.")
+
     status = "OK (Saludable)" if not alerts else "ATENCIÓN (Advertencias detectadas)"
 
     return {
