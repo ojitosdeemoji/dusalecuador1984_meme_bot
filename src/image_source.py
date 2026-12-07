@@ -1,6 +1,7 @@
 """Módulo selector y gestor de fuentes de imágenes con contingencia (fallback)."""
 
 import io
+import random # NUEVO
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 from twscrape import AccountsPool
@@ -33,7 +34,7 @@ def select_local_image_fallback(
 
     used_set = set(used_hashes)
 
-    # Buscar primera imagen no utilizada
+    # Buscar imagen no utilizada
     for img_path in image_files:
         raw_bytes = img_path.read_bytes()
         img_hash = compute_image_hash(raw_bytes)
@@ -45,13 +46,15 @@ def select_local_image_fallback(
                 "source_license": "autorizada_local",
             }
 
-    # Si todas fueron utilizadas, reciclar la primera
-    first_path = image_files[0]
-    first_bytes = first_path.read_bytes()
-    first_hash = compute_image_hash(first_bytes)
-    return first_bytes, first_hash, {
+    # FIX CRÍTICO: Si todas fueron utilizadas, reciclar AL AZAR, no siempre la primera.
+    recycled_path = random.choice(image_files)
+    recycled_bytes = recycled_path.read_bytes()
+    recycled_hash = compute_image_hash(recycled_bytes)
+    print(f"[IMAGE_SOURCE] Catálogo agotado. Reciclando imagen al azar: {recycled_path.name}")
+    
+    return recycled_bytes, recycled_hash, {
         "source_type": "local_fallback",
-        "source_file": first_path.name,
+        "source_file": recycled_path.name,
         "source_author": "archivo_local",
         "source_license": "autorizada_local_reciclada",
     }
@@ -67,18 +70,19 @@ async def acquire_image_with_fallback(
     """Obtiene una imagen desde X o activa el catálogo local ante cualquier fallo."""
     used_set = set(used_hashes)
 
-    # 1. Intentar extracción en X si no se forzó el fallback
     if not force_fallback and pool and active_usernames:
-        for username in active_usernames:
+        # FIX: Aleatorizar el orden de las cuentas para no consultar siempre la misma primero
+        shuffled_users = list(active_usernames)
+        random.shuffle(shuffled_users)
+
+        for username in shuffled_users:
             try:
                 candidates = await get_user_timeline_image_candidates(pool, username, limit=5)
                 for candidate in candidates:
-                    # Descargar y validar que no haya sido utilizada
                     raw_bytes = await download_image_bytes(candidate["image_url"])
                     img_hash = compute_image_hash(raw_bytes)
 
                     if img_hash not in used_set:
-                        # Verificar que Pillow pueda decodificarla
                         load_and_sanitize_image(io.BytesIO(raw_bytes))
                         return raw_bytes, img_hash, {
                             "source_type": "x_twitter",
@@ -91,7 +95,6 @@ async def acquire_image_with_fallback(
             except Exception as exc:
                 print(f"[IMAGE_SOURCE] Excepción al consultar @{username} en X: {exc}. Continuando...")
 
-    # 2. Conmutación a contingencia local
     reason = "Forzado por prueba" if force_fallback else "Fallo o agotamiento de fuentes en X"
     print(f"[IMAGE_SOURCE] Activando catálogo local de reserva. Motivo: {reason}")
 
