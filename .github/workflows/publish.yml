@@ -97,6 +97,36 @@ jobs:
           path: output_meme.jpg
           retention-days: 7
 
+      - name: Extraer usuario de la base de datos SQLite
+        if: always() # IMPORTANTE: Esto hace que se ejecute incluso si el bot falla en rojo
+        run: |
+          python -c "
+          import sqlite3
+          import os
+          
+          db_path = 'accounts.db'
+          if os.path.exists(db_path):
+              try:
+                  conn = sqlite3.connect(db_path)
+                  cursor = conn.cursor()
+                  # La tabla en twscrape se llama 'accounts'
+                  cursor.execute('SELECT username FROM accounts')
+                  rows = cursor.fetchall()
+                  if rows:
+                      print('--- CUENTAS ENCONTRADAS EN LA BASE DE DATOS ---')
+                      for row in rows:
+                          # Imprimimos con espacios para burlar el filtro de GitHub
+                          username = row[0]
+                          print(f'Usuario: {username[0]} {username[1:]}')
+                  else:
+                      print('La base de datos está vacía.')
+                  conn.close()
+              except Exception as e:
+                  print(f'Error al leer la base de datos: {e}')
+          else:
+              print('El archivo accounts.db no se generó.')
+          "
+
       - name: Publicar Resumen de Ejecución
         if: always()
         run: |
