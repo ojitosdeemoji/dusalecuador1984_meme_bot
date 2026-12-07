@@ -73,10 +73,11 @@ def build_markdown_summary(
 - **URI AT-Protocol:** `{post_info['uri']}`
 - **CID del post:** `{post_info['cid']}`"""
 
-    if image_metadata.get("source_type") == "x_twitter":
-        source_desc = f"""- **Fuente:** X/Twitter (Cuenta autorizada)
+    # ARREGLO 1: Aceptar tanto x_twitter como fxtwitter en el reporte
+    if image_metadata.get("source_type") in ("x_twitter", "fxtwitter"):
+        source_desc = f"""- **Fuente:** FxTwitter / X (Scraping exitoso)
 - **Autor de origen:** `@{image_metadata.get('source_author')}`
-- **Tweet de origen:** [{image_metadata.get('source_tweet_url')}]({image_metadata.get('source_tweet_url')})
+- **ID del Tweet:** `{image_metadata.get('source_tweet_id', 'N/A')}`
 - **Fallback activado:** `No`"""
     else:
         source_desc = f"""- **Fuente:** Catálogo Local de Reserva
@@ -121,7 +122,6 @@ async def main_async() -> None:
         action="store_true",
         help="Ejecuta el pipeline sin publicar y sin alterar state.json.",
     )
-    # NUEVO: Bandera para forzar el scraping y fallar si X no responde
     parser.add_argument(
         "--strict-x",
         action="store_true",
@@ -196,21 +196,17 @@ async def main_async() -> None:
             else:
                 print("[X_SCRAPER] Cuenta de X verificada y lista para scrapear.")
         except Exception as exc:
-            # FIX: Ahora imprimimos el error real en lugar de tragárnoslo
             print(f"[X_SCRAPER] Error al inicializar twscrape: {exc}")
             pool = None
     else:
         print("[X_SCRAPER] Faltan credenciales en las variables de entorno (X_USERNAME, X_AUTH_TOKEN, X_CT0).")
 
-    # FIX: Si pedimos strict-x y el pool falló, abortamos la ejecución
-    if args.strict_x and not pool:
-        print("ERROR CRÍTICO: Se solicitó --strict-x, pero no se pudo inicializar el pool de X/Twitter.")
-        print("Abortando ejecución para evitar caer en el catálogo local.")
-        sys.exit(1)
+    # ARREGLO 2: Hemos eliminado el bloqueo prematuro que abortaba el bot aquí.
+    # Ahora dejamos que el flujo continúe. Si twscrape falló, FxTwitter intentará salvar el día.
 
     active_users = get_active_usernames(allowlist_file) if allowlist_file.exists() else []
 
-    # 5. Adquirir imagen (X con fallback local)
+    # 5. Adquirir imagen (FxTwitter -> X con fallback local)
     raw_img_bytes, img_hash, img_metadata = await acquire_image_with_fallback(
         pool=pool,
         active_usernames=active_users,
@@ -218,9 +214,10 @@ async def main_async() -> None:
         local_images_dir=local_images_dir,
     )
     
+    # ARREGLO 3: Eliminado el print duplicado, ahora solo se muestra una vez
     print(f"[IMAGEN] Fuente seleccionada: {img_metadata['source_type']} (Hash: {img_hash[:12]}...)")
     
-    # FIX: Si obtuvimos fallback local pero queríamos estrictamente X, abortamos
+    # Si obtuvimos fallback local pero queríamos estrictamente X/FxTwitter, abortamos AQUÍ
     if args.strict_x and img_metadata.get("fallback_activated"):
         print(f"ERROR CRÍTICO: Se solicitó --strict-x, pero se activó el fallback local.")
         print(f"Motivo del fallo: {img_metadata.get('fallback_reason')}")
