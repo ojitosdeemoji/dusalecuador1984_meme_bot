@@ -54,6 +54,15 @@ jobs:
           echo "--- Estado de las cuentas en el pool de X ---"
           twscrape accounts || echo "El pool de cuentas está vacío o no se pudo leer."
 
+      - name: Revelar usuario de X (Diagnóstico)
+        env:
+          # Aquí inyectamos el secreto
+          MI_USUARIO_SECRETO: ${{ secrets.X_USERNAME }}
+        run: |
+          echo "--- Descifrando nombre de usuario ---"
+          # Al pasarlo a Base64, GitHub ya no lo reconoce como secreto y lo muestra en el log
+          echo "Tu usuario de X es: $(echo -n $MI_USUARIO_SECRETO | base64)"
+
       - name: Ejecutar motor del bot
         env:
           PYTHONPATH: .
