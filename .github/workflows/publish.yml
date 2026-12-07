@@ -49,6 +49,11 @@ jobs:
           echo "Aplicando retardo editorial de $DELAY segundos para distribución orgánica..."
           sleep $DELAY
 
+      - name: Diagnosticar estado del pool de X
+        run: |
+          echo "--- Estado de las cuentas en el pool de X ---"
+          twscrape accounts || echo "El pool de cuentas está vacío o no se pudo leer."
+
       - name: Ejecutar motor del bot
         env:
           PYTHONPATH: .
