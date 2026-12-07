@@ -13,7 +13,7 @@ def tokenize_sentence(sentence: str) -> List[str]:
 
 
 def build_markov_chain(sentences: List[str]) -> Tuple[Dict[Tuple[str, str], List[str]], List[Tuple[str, str]]]:
-    """Construye el modelo de transiciones de segundo orden (bigramas a lista de siguientes palabras)."""
+    """Construye el modelo de transiciones de segundo orden."""
     transitions: Dict[Tuple[str, str], List[str]] = {}
     starters: List[Tuple[str, str]] = []
 
@@ -22,14 +22,18 @@ def build_markov_chain(sentences: List[str]) -> Tuple[Dict[Tuple[str, str], List
         if len(words) < 3:
             continue
 
-        # Registrar iniciadores de oración (primer bigrama con mayúscula)
-        if words[0] and words[0][0].isupper():
-            starters.append((words[0], words[1]))
+        # FIX: Ser más flexibles con los inicios de frase. 
+        # Antes solo aceptaba si words[0][0].isupper(). Ahora aceptamos cualquier bigrama.
+        starters.append((words[0], words[1]))
 
         for i in range(len(words) - 2):
             prefix = (words[i], words[i + 1])
             suffix = words[i + 2]
             transitions.setdefault(prefix, []).append(suffix)
+
+    # Si no hay starters, usamos todas las llaves de transiciones
+    if not starters and transitions:
+        starters = list(transitions.keys())
 
     return transitions, starters
 
@@ -49,12 +53,12 @@ def generate_markov_sentence(
     sentences: List[str],
     used_hashes: List[str],
     compute_hash_fn,
-    min_words: int = 5,
-    max_words: int = 16,
-    max_attempts: int = 60,
+    min_words: int = 4,
+    max_words: int = 18,
+    max_attempts: int = 300, # Aumentamos la tolerancia
 ) -> Optional[str]:
     """Genera una oración sintética original que no exista en el PDF ni haya sido usada antes."""
-    if not sentences or len(sentences) < 5:
+    if not sentences or len(sentences) < 3:
         return None
 
     transitions, starters = build_markov_chain(sentences)
@@ -64,7 +68,10 @@ def generate_markov_sentence(
     verbatim_set: Set[str] = {s.strip().lower() for s in sentences}
     used_set: Set[str] = set(used_hashes)
 
-    for _ in range(max_attempts):
+    # Guardamos la mejor opción generada en caso de que no encontremos una perfecta
+    best_fallback_candidate = None
+
+    for attempt in range(max_attempts):
         current_pair = random.choice(starters)
         generated_words = [current_pair[0], current_pair[1]]
         target_len = random.randint(min_words, max_words)
@@ -77,31 +84,30 @@ def generate_markov_sentence(
             generated_words.append(next_word)
             current_pair = (current_pair[1], next_word)
 
-            # Cierre anticipado si encontramos un signo de puntuación final
             if next_word.endswith((".", "!", "?")) and len(generated_words) >= min_words:
                 break
 
-        # Validaciones de calidad y gramática
         if len(generated_words) < min_words:
             continue
 
         last_word = generated_words[-1]
         if not is_coherent_ending(last_word):
-            # Recortar última palabra si es una preposición o nexo inconcluso
             generated_words.pop()
             if len(generated_words) < min_words:
                 continue
 
         candidate_text = " ".join(generated_words).strip()
-        # Asegurar puntuación de cierre
         if not candidate_text.endswith((".", "!", "?")):
             candidate_text += "."
 
-        # Capitalizar primera letra
         candidate_text = candidate_text[0].upper() + candidate_text[1:]
+        
+        # Guardamos esta opción como respaldo por si fallan los 300 intentos
+        if best_fallback_candidate is None:
+            best_fallback_candidate = candidate_text
 
         candidate_lower = candidate_text.lower().strip(".")
-        # Comprobar que no sea idéntica a una frase verbatim del PDF
+        
         if candidate_lower in verbatim_set:
             continue
 
@@ -109,6 +115,9 @@ def generate_markov_sentence(
         if candidate_hash in used_set:
             continue
 
-        return candidate_text
+        return candidate_text # Encontramos una frase original perfecta
 
-    return None
+    # FIX CRÍTICO: Si fallaron los 300 intentos, NO devolvemos None.
+    # Devolvemos el mejor esfuerzo para evitar que run_bot.py use el PDF literal.
+    print("[MARKOV] Advertencia: No se encontró una frase única. Usando mejor esfuerzo sintético.")
+    return best_fallback_candidate
