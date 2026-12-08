@@ -3928,6 +3928,34 @@
       "quotes": 0,
       "score": 0.0,
       "metrics_updated_at": "2026-12-08T16:20:10.732338+00:00"
+    },
+    {
+      "phrase_hash": "37622ca02cd8b71bebc3a2a7c637e00c480f27c298fd322fc8c2ef4ef6ccae2d",
+      "image_hash": "db694fdd62b8e9a5cb36fb6ad818a5c8061f86c38eb96fa979acf8245d04fbc2",
+      "uri": "at://did:plc:rt3iouw4aulgxopixuk32qbx/app.bsky.feed.post/3n46vqbpmoo2l",
+      "cid": "bafyreiddwqbj5ptpy7dn4ul6mqdv65do4cr6y3tgk5klgdm2grjvtsujni",
+      "post_url": "https://bsky.app/profile/dusalecuador.bsky.social/post/3n46vqbpmoo2l",
+      "published_at": "2026-12-08T22:32:56.660687+00:00",
+      "source_type": "fxtwitter",
+      "source_file": "https://pbs.twimg.com/media/HYApkNJWcAAMfu7.jpg?name=orig",
+      "source_author": "voceriagobierno",
+      "source_tweet_url": "",
+      "source_tweet_id": "2125744731686584582",
+      "fallback_activated": false,
+      "decision_mode": "exploration",
+      "learning_phase": "Fase 3: Equilibrio Generativo",
+      "generation_method": "markov_chain",
+      "is_markov": true,
+      "phrase_text": "No había en la cama, donde se bajaba a otra calle en la calle.",
+      "lines_count": 2,
+      "text_position": "top_and_bottom",
+      "aspect_ratio": 0.8,
+      "approx_luminosity": 77.99,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "score": 0.0
     }
   ],
   "used_phrase_hashes": [
@@ -4066,7 +4094,8 @@
     "1eb367b56c5fcc26090175fa07a04ba8803c1d50263bd477e011ea20b401f30c",
     "ef9f96356643a59286238feb00e44b222af71de204a4cf4bcbbd19e5443c251d",
     "883fd5fb0795a01e2372d24549cec7323c42e893008cfa88184bca39e2cdf4b3",
-    "1761c4033ae459c873ca90b3c3e8eb8e2e67e9c9e3fe037178e42c1337fe9fb2"
+    "1761c4033ae459c873ca90b3c3e8eb8e2e67e9c9e3fe037178e42c1337fe9fb2",
+    "37622ca02cd8b71bebc3a2a7c637e00c480f27c298fd322fc8c2ef4ef6ccae2d"
   ],
   "used_image_hashes": [
     "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
@@ -4163,7 +4192,8 @@
     "2a16f5d45c886b1925d5ea4dc66b187f93662619ac8e638a552b81ffb85bde7a",
     "25da6d385fc4f996121019497997f24760c733dad4c6e429f630399cf58f18b8",
     "bd7d1d9e8f7e02a44f81eb4b0f1b6c171d7b7c66c91a894d6e1144371b2a3752",
-    "9942ae38e0952c10ba77babfc586647bbf72b0cdc19c46c1c0d235e3ad7bcb68"
+    "9942ae38e0952c10ba77babfc586647bbf72b0cdc19c46c1c0d235e3ad7bcb68",
+    "db694fdd62b8e9a5cb36fb6ad818a5c8061f86c38eb96fa979acf8245d04fbc2"
   ],
   "last_metrics_refresh": "2026-12-08T16:20:10.732338+00:00"
 }
