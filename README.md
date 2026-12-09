@@ -1,42 +1,36 @@
-# 🎭 dusalecuador1984_meme_bot: Generador autónomo de collage/meme digital
+# 🎭 dusalecuador1984_meme_bot: Autonomous Cybernetic Collage & Satire Engine
+### *Generador autónomo de collage y sátira algorítmica (Bilingual Technical & Conceptual Report)*
 
-[![Publicar Meme](https://github.com/ojitosdeemoji/dusalecuador1984_meme_bot/actions/workflows/publish.yml/badge.svg)](https://github.com/ojitosdeemoji/dusalecuador1984_meme_bot/actions/workflows/publish.yml)
-[![Recopilar Métricas](https://github.com/ojitosdeemoji/dusalecuador1984_meme_bot/actions/workflows/metrics.yml/badge.svg)](https://github.com/ojitosdeemoji/dusalecuador1984_meme_bot/actions/workflows/metrics.yml)
-[![Validar Proyecto](https://github.com/ojitosdeemoji/dusalecuador1984_meme_bot/actions/workflows/validate.yml/badge.svg)](https://github.com/ojitosdeemoji/dusalecuador1984_meme_bot/actions/workflows/validate.yml)
-[![Health Check](https://github.com/ojitosdeemoji/dusalecuador1984_meme_bot/actions/workflows/health_check.yml/badge.svg)](https://github.com/ojitosdeemoji/dusalecuador1984_meme_bot/actions/workflows/health_check.yml)
-[![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/downloads/)
-[![Bluesky](https://img.shields.io/badge/Bluesky-AT%20Protocol-0085ff.svg)](https://bsky.app)
-
-**dusalecuador1984_meme_bot** es un agente cibernético autónomo diseñado para generar, componer y publicar memes.
-
-La obra fusiona fragmentos del texto clásico *1984* de George Orwell (sintetizados mediante Cadenas de Markov) con imágenes institucionales extraídas automáticamente vía *web scraping* desde las redes oficiales del Ejecutivo y Ministerios. Todo el proceso es ejecutado de forma autónoma por un bot en **Bluesky**, actuando como un experimento sobre la autoría, el vacio legal, la persecución estatal contra la cultura memética y la libertad de expresión en la esfera digital.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/)
+[![Protocol: AT / Bluesky](https://img.shields.io/badge/Protocol-AT%20%2F%20Bluesky-0085ff.svg)](https://bsky.app/profile/dusalecuador.bsky.social)
 
 ---
 
-## 👁️ Declaración Conceptual
+## 🇬🇧 English Technical & Conceptual Overview
 
-En el contexto hipervigilado del presente sociopolítico, la persecución estatal frente a la sátira digital y la penalización de expresiones en redes sociales han instaurado una atmósfera de paranoia colectiva que resuena con el *Gran Hermano* orwelliano. 
+### Abstract
+**`dusalecuador1984_meme_bot`** is an open-source, autonomous cybernetic agent and computational media-art project designed to synthesize, compose, and publish algorithmic political satire on decentralized social networks (Bluesky / AT Protocol). The system juxtaposes probabilistic text fragments synthesized via **Markov Chains** from George Orwell’s *1984* with public institutional imagery retrieved dynamically from official government communication channels. Operating continuously via serverless GitHub Actions with an adaptive reinforcement feedback loop, the project investigates distributed authorship, algorithmic discourse analysis, and memetic culture as critical commentary in the digital public sphere.
 
-**dusalecuador1984_meme_bot** responde a esta problemática mediante las siguientes premisas:
+### 1. Conceptual Framework & Media Theory
+In contemporary hyper-mediated environments, digital satire and memetic expression frequently face institutional scrutiny and algorithmic moderation. **`dusalecuador1984_meme_bot`** addresses this tension through three research axes:
+1. **Distributed & Cybernetic Authorship:** Rather than operating as a manual publishing tool, the software functions as an autonomous cybernetic loop. The artist acts as a systems architect and conceptual director, delegating real-time synthesis and publication to deterministic and probabilistic algorithms.
+2. **Discourse Juxtaposition & Semiotic Detournement:** By pairing official state communication photography with dystopian literary syntax (*1984*), the system creates an automated *détournement*—exposing the aesthetic and rhetorical structures of institutional power.
+3. **Audience-in-the-Loop Cybernetics:** Through automated telemetry (`metrics_collector` and `decision_engine`), public engagement (likes and reposts) feeds back into the scoring weights, allowing the audience to co-evolve the bot's generative parameters over time.
 
-1. **Suspensión de la Autoría Tradicional:** Ante la falta de capacidades técnicas avanzadas para programar y la urgencia de responder a la contingencia actual (*FOMO*), se utiliza la Inteligencia Artificial no solo como prótesis instrumental, sino como un **agente ejecutor**. El creador actúa como un *director conceptual*, desplazando la responsabilidad autoral hacia un proceso algorítmico y descentralizado.
-2. **Zona Gris y Vaciado Legal:** El artista no selecciona directamente las imágenes, no redacta las frases ni presiona el botón de envío. La obra existe como un bucle generativo implantado en un modelo cibernético que se autoalimenta e interactúa de manera autónoma con el público.
-3. **Sátira como Resistencia Alogrítmica:** El meme deja de ser un chiste efímero para convertirse en una herramienta de distanciamiento crítico, enfrentando la imaginería del poder institucional con la sintaxis del control político distópico.
-
----
-
-## 🏛️ Arquitectura del Sistema
+### 2. System Architecture & Pipeline
+The repository treats GitHub not merely as static version control, but as a self-sustaining runtime environment using scheduled workflows (`publish.yml`) and atomic JSON state persistence (`data/state.json`):
 
 ```text
        ┌────────────────────────┐         ┌────────────────────────┐
-       │   data/corpus.pdf      │         │ Cuentas Gubernamentales│
-       │     (Texto 1984)       │         │ (Scraping de Imágenes) │
+       │   data/corpus.pdf      │         │  Public Institutional  │
+       │    (1984 Text Corpus)  │         │   Image Sources (Web)  │
        └───────────┬────────────┘         └───────────┬────────────┘
                    │                                  │
                    ▼                                  ▼
        ┌────────────────────────┐         ┌────────────────────────┐
        │  src/markov_generator  │         │    src/image_source    │
-       │ (Síntesis de Markov)   │         │ (Extracción + Fallback)│
+       │   (Markov Synthesis)   │         │ (Retrieval + Fallback) │
        └───────────┬────────────┘         └───────────┬────────────┘
                    │                                  │
                    └────────────────┬─────────────────┘
@@ -44,7 +38,7 @@ En el contexto hipervigilado del presente sociopolítico, la persecución estata
                                     ▼
                       ┌───────────────────────────┐
                       │    src/image_composer     │
-                      │  (Renderizado con Pillow) │
+                      │  (Pillow Layer Rendering) │
                       └─────────────┬─────────────┘
                                     │
                                     ▼
@@ -56,21 +50,54 @@ En el contexto hipervigilado del presente sociopolítico, la persecución estata
                                     ▼
        ┌────────────────────────┐       ┌────────────────────────┐
        │  src/metrics_collector │       │    data/state.json     │
-       │  (Lectura de Feedback) │──────▶│ (Persistencia Atómica) │
+       │  (Telemetry Feedback)  │──────▶│  (Atomic Persistence)  │
        └───────────┬────────────┘       └───────────┬────────────┘
                    │                                │
                    ▼                                ▼
        ┌────────────────────────┐       ┌────────────────────────┐
        │      src/scoring       │──────▶│  src/decision_engine   │
-       │ (Atenuación Temporal)  │       │ (Exploración/Explotac.)│
+       │   (Temporal Decay)     │       │ (Exploration/Exploit.) │
        └────────────────────────┘       └────────────────────────┘
-```
+3. Technical Modules (src/)
+src/markov_generator.py: Parses and tokenizes the literary corpus (corpus.pdf) to generate probabilistic aphorisms and authoritarian-style syntactic structures without heavy LLM overhead.
 
----
+src/image_source.py: Retrieves current public photographic assets from institutional feeds with resilient fallback mechanisms.
 
-## 🛠️ Componentes Técnicos
+src/image_composer.py: Uses Pillow (PIL) to dynamically calculate bounding boxes, typography scaling, and visual overlays, rendering standardized memetic compositions.
 
-- **Síntesis de Markov (`src/markov_generator`):** Descompone la novela *1984* para generar aforismos y estructuras sintácticas de tono autoritario y distópico de forma probabilística.
-- **Extracción de Imagen (`src/image_source`):** Realiza *web scraping* dinámico sobre fuentes de información institucional y cuentas gubernamentales públicas, extrayendo material fotográfico de contingencia.
-- **Composición Visual (`src/image_composer`):** Tipografía y superposición en capas mediante Pillow, imitando la estética del "meme" como vehículo de mensaje político.
-- **Retroalimentación Adaptativa (`src/decision_engine`):** Monitorea la respuesta de la audiencia en Bluesky (*likes* y *reposts*) para ajustar gradualmente las estrategias generativas del bot, convirtiendo al público en parte de la cadena cibernética de la obra.
+src/publisher.py: Authenticates and dispatches rich media posts (images + alt-text/captions) to Bluesky via the AT Protocol.
+
+src/metrics_collector.py, src/scoring.py & src/decision_engine.py: Implements a lightweight multi-armed bandit / exploration-exploitation loop with temporal decay, reading social telemetry to balance novel generative strategies against historically engaging patterns.
+
+4. Reproducibility & Open-Source Roadmap
+This repository is licensed under the MIT License to serve as an accessible educational template for digital artists, creative coders, and researchers exploring low-cost autonomous bots, AT Protocol integration, and physical-computing extensions (bridging bot telemetry with embedded microcontrollers and thermal receipt printers).
+
+See docs/operations_manual.md for deployment and environment variable configuration.
+
+Run pytest tests/test_health_check.py to verify pipeline integrity.
+
+🇪🇸 Informe Conceptual y Técnico en Español
+Resumen
+dusalecuador1984_meme_bot es un agente cibernético autónomo de código abierto diseñado para generar, componer y publicar sátira política algorítmica. La obra fusiona fragmentos del texto clásico 1984 de George Orwell (sintetizados mediante Cadenas de Markov) con imágenes institucionales públicas extraídas de canales oficiales. Todo el ciclo de vida —desde la síntesis textual hasta la retroalimentación de métricas— se ejecuta de forma desatendida mediante GitHub Actions sobre el protocolo descentralizado AT Protocol (Bluesky), operando como una investigación práctica sobre autoría distribuida, cultura memética y libertad de expresión en la esfera digital.
+
+👁️ Declaración Conceptual
+En el contexto hipervigilado del presente sociopolítico, las tensiones entre la sátira digital y el control institucional sobre la expresión en redes sociales han reavivado debates propios de la distopía orwelliana. dusalecuador1984_meme_bot responde a este escenario mediante tres ejes:
+
+Autoría Cibernética y Distribuida: El artista actúa como arquitecto de sistemas y director conceptual, desplazando la ejecución cotidiana hacia un bucle algorítmico transparente y auditable.
+
+Desvío Semiótico (Détournement) Automatizado: Al cruzar la imaginería oficial del poder institucional con la sintaxis del control político distópico de 1984, el sistema genera un distanciamiento crítico automatizado.
+
+Cibernética de Retroalimentación Social: El público no es un receptor pasivo; sus interacciones (likes y reposts) son leídas por el motor de decisión para recalibrar probabilísticamente las futuras composiciones del bot.
+
+🛠️ Componentes Técnicos
+Síntesis de Markov (src/markov_generator): Descompone la novela 1984 para generar aforismos y estructuras sintácticas de tono autoritario de forma probabilística y con mínimo consumo computacional.
+
+Extracción de Imagen (src/image_source): Recupera material fotográfico público de contingencia institucional con mecanismos de respaldo (fallback).
+
+Composición Visual (src/image_composer): Renderizado dinámico de tipografía y capas mediante Pillow, estructurando el formato visual del meme como vehículo de crítica cultural.
+
+Motor de Decisión Adaptativo (src/metrics_collector, src/scoring, src/decision_engine): Monitorea la respuesta de la audiencia en Bluesky aplicando atenuación temporal (temporal decay) y balance de exploración/explotación para ajustar gradualmente las estrategias generativas de la obra.
+
+Live Agent / Agente en vivo: @dusalecuador.bsky.social
+
+Author / Autor: ojitosdeemoji
