@@ -3986,6 +3986,34 @@
       "quotes": 0,
       "score": 0.0,
       "metrics_updated_at": "2026-12-09T18:44:12.770729+00:00"
+    },
+    {
+      "phrase_hash": "5d43b80e85ef1609e88e7984e15ba940fd289a6ef114e33dab3df8c9b8b410a9",
+      "image_hash": "c603d756b77e56e75d04339f3f5228b0c83a017cc3d22ef5b7fca6926b498646",
+      "uri": "at://did:plc:rt3iouw4aulgxopixuk32qbx/app.bsky.feed.post/3n4bqv4vavr24",
+      "cid": "bafyreiajskyiezeadnsiyvghnzzjj5ukaolcggeovvnqbg5s375gmm5bue",
+      "post_url": "https://bsky.app/profile/dusalecuador.bsky.social/post/3n4bqv4vavr24",
+      "published_at": "2026-12-10T01:44:09.805579+00:00",
+      "source_type": "fxtwitter",
+      "source_file": "https://pbs.twimg.com/media/HZIbLTcWcAAxm46.jpg?name=orig",
+      "source_author": "GobiernodeChile",
+      "source_tweet_url": "",
+      "source_tweet_id": "2130795460684321107",
+      "fallback_activated": false,
+      "decision_mode": "exploitation",
+      "learning_phase": "Fase 3: Equilibrio Generativo",
+      "generation_method": "verbatim_extract",
+      "is_markov": false,
+      "phrase_text": "Durante algún tiempo permaneció contem plando estúpidamente el papel.",
+      "lines_count": 2,
+      "text_position": "top_and_bottom",
+      "aspect_ratio": 1.0,
+      "approx_luminosity": 239.04,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "score": 0.0
     }
   ],
   "used_phrase_hashes": [
@@ -4126,7 +4154,8 @@
     "883fd5fb0795a01e2372d24549cec7323c42e893008cfa88184bca39e2cdf4b3",
     "1761c4033ae459c873ca90b3c3e8eb8e2e67e9c9e3fe037178e42c1337fe9fb2",
     "37622ca02cd8b71bebc3a2a7c637e00c480f27c298fd322fc8c2ef4ef6ccae2d",
-    "7c331348fafb0cce9ae4674375bc1972a658ced6eed6ed9f7eda16250f32cb53"
+    "7c331348fafb0cce9ae4674375bc1972a658ced6eed6ed9f7eda16250f32cb53",
+    "5d43b80e85ef1609e88e7984e15ba940fd289a6ef114e33dab3df8c9b8b410a9"
   ],
   "used_image_hashes": [
     "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
@@ -4225,7 +4254,8 @@
     "bd7d1d9e8f7e02a44f81eb4b0f1b6c171d7b7c66c91a894d6e1144371b2a3752",
     "9942ae38e0952c10ba77babfc586647bbf72b0cdc19c46c1c0d235e3ad7bcb68",
     "db694fdd62b8e9a5cb36fb6ad818a5c8061f86c38eb96fa979acf8245d04fbc2",
-    "d2a1f25d6e42b8761f492c66df7807fc992146ef13ca36f68a368b1230a02ebe"
+    "d2a1f25d6e42b8761f492c66df7807fc992146ef13ca36f68a368b1230a02ebe",
+    "c603d756b77e56e75d04339f3f5228b0c83a017cc3d22ef5b7fca6926b498646"
   ],
   "last_metrics_refresh": "2026-12-09T18:44:12.770729+00:00"
 }
