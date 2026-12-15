@@ -4015,6 +4015,34 @@
       "quotes": 0,
       "score": 0.0,
       "metrics_updated_at": "2026-12-14T22:02:33.476777+00:00"
+    },
+    {
+      "phrase_hash": "68e595bf99511819cd7b5909b30dbf54650e7adeb25cf037bf15e5e4c5944d90",
+      "image_hash": "816e98bede90441b03d428c8243b10857f836f44378e9234dec743fe038e440d",
+      "uri": "at://did:plc:rt3iouw4aulgxopixuk32qbx/app.bsky.feed.post/3n4p2zejplt2r",
+      "cid": "bafyreiheo6i57lhwenypigy3rydo6qczcriaulop4gy6ukceshmivzt6vq",
+      "post_url": "https://bsky.app/profile/dusalecuador.bsky.social/post/3n4p2zejplt2r",
+      "published_at": "2026-12-15T08:50:05.976725+00:00",
+      "source_type": "fxtwitter",
+      "source_file": "https://pbs.twimg.com/media/HRtECZ9a4AA8FQU.jpg?name=orig",
+      "source_author": "joseantoniokast",
+      "source_tweet_url": "",
+      "source_tweet_id": "2097344869391814900",
+      "fallback_activated": false,
+      "decision_mode": "exploitation",
+      "learning_phase": "Fase 3: Equilibrio Generativo",
+      "generation_method": "verbatim_extract",
+      "is_markov": false,
+      "phrase_text": "La telepantalla transmitía ahora estridente mú sica militar.",
+      "lines_count": 2,
+      "text_position": "top_and_bottom",
+      "aspect_ratio": 1.08,
+      "approx_luminosity": 115.17,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "score": 0.0
     }
   ],
   "used_phrase_hashes": [
@@ -4156,7 +4184,8 @@
     "1761c4033ae459c873ca90b3c3e8eb8e2e67e9c9e3fe037178e42c1337fe9fb2",
     "37622ca02cd8b71bebc3a2a7c637e00c480f27c298fd322fc8c2ef4ef6ccae2d",
     "7c331348fafb0cce9ae4674375bc1972a658ced6eed6ed9f7eda16250f32cb53",
-    "5d43b80e85ef1609e88e7984e15ba940fd289a6ef114e33dab3df8c9b8b410a9"
+    "5d43b80e85ef1609e88e7984e15ba940fd289a6ef114e33dab3df8c9b8b410a9",
+    "68e595bf99511819cd7b5909b30dbf54650e7adeb25cf037bf15e5e4c5944d90"
   ],
   "used_image_hashes": [
     "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
@@ -4256,7 +4285,8 @@
     "9942ae38e0952c10ba77babfc586647bbf72b0cdc19c46c1c0d235e3ad7bcb68",
     "db694fdd62b8e9a5cb36fb6ad818a5c8061f86c38eb96fa979acf8245d04fbc2",
     "d2a1f25d6e42b8761f492c66df7807fc992146ef13ca36f68a368b1230a02ebe",
-    "c603d756b77e56e75d04339f3f5228b0c83a017cc3d22ef5b7fca6926b498646"
+    "c603d756b77e56e75d04339f3f5228b0c83a017cc3d22ef5b7fca6926b498646",
+    "816e98bede90441b03d428c8243b10857f836f44378e9234dec743fe038e440d"
   ],
   "last_metrics_refresh": "2026-12-14T22:02:33.476777+00:00"
 }
