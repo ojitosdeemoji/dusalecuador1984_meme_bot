@@ -4101,6 +4101,34 @@
       "replies": 0,
       "quotes": 0,
       "score": 0.0
+    },
+    {
+      "phrase_hash": "07fdb47d52839a8cfa29e89c5e306f02f8b754fb6132c221f8aea2a2922cdee1",
+      "image_hash": "77f4a14f2d4807f7b0d28c119ac0a4329beff03601a6db1966a7ddd25b238860",
+      "uri": "at://did:plc:rt3iouw4aulgxopixuk32qbx/app.bsky.feed.post/3n4vgpk52lu2c",
+      "cid": "bafyreihtvpe6torfhmybeedol5tbs34lnylojsd26h36adx7etpgh4kk3a",
+      "post_url": "https://bsky.app/profile/dusalecuador.bsky.social/post/3n4vgpk52lu2c",
+      "published_at": "2026-12-17T21:35:19.794379+00:00",
+      "source_type": "fxtwitter",
+      "source_file": "https://pbs.twimg.com/media/HDASqltX0AEcAbS.jpg?name=orig",
+      "source_author": "joseantoniokast",
+      "source_tweet_url": "",
+      "source_tweet_id": "2031143962497449997",
+      "fallback_activated": false,
+      "decision_mode": "exploitation",
+      "learning_phase": "Fase 3: Equilibrio Generativo",
+      "generation_method": "verbatim_extract",
+      "is_markov": false,
+      "phrase_text": "Sólo tenía que traslad ar al papel el interminable e inquieto monólogo que desde hacia muchos años venía corriéndose por la cabeza.",
+      "lines_count": 2,
+      "text_position": "top_and_bottom",
+      "aspect_ratio": 1.33,
+      "approx_luminosity": 159.25,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "score": 0.0
     }
   ],
   "used_phrase_hashes": [
@@ -4245,7 +4273,8 @@
     "5d43b80e85ef1609e88e7984e15ba940fd289a6ef114e33dab3df8c9b8b410a9",
     "68e595bf99511819cd7b5909b30dbf54650e7adeb25cf037bf15e5e4c5944d90",
     "ec14123ee8e129decc8971a8f9527b0bc2ff887b17d6cd03a47d472b8f5d33f5",
-    "1c933ac1987b317e808f80318df49097ff5b3bc7fb8c29b3e40dd516409747ef"
+    "1c933ac1987b317e808f80318df49097ff5b3bc7fb8c29b3e40dd516409747ef",
+    "07fdb47d52839a8cfa29e89c5e306f02f8b754fb6132c221f8aea2a2922cdee1"
   ],
   "used_image_hashes": [
     "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
@@ -4348,7 +4377,8 @@
     "c603d756b77e56e75d04339f3f5228b0c83a017cc3d22ef5b7fca6926b498646",
     "816e98bede90441b03d428c8243b10857f836f44378e9234dec743fe038e440d",
     "aac7a9419abf9558a31092eda2228673cd536454b2dbb76d1efd5d476bb3e2a2",
-    "b651a836ad6018aa7778aee8d5d70457378d5158504d67b9f36256383ba13c2b"
+    "b651a836ad6018aa7778aee8d5d70457378d5158504d67b9f36256383ba13c2b",
+    "77f4a14f2d4807f7b0d28c119ac0a4329beff03601a6db1966a7ddd25b238860"
   ],
   "last_metrics_refresh": "2026-12-17T11:29:45.061840+00:00"
 }
