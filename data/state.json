@@ -4044,6 +4044,34 @@
       "quotes": 0,
       "score": 0.0,
       "metrics_updated_at": "2026-12-16T15:51:29.442553+00:00"
+    },
+    {
+      "phrase_hash": "ec14123ee8e129decc8971a8f9527b0bc2ff887b17d6cd03a47d472b8f5d33f5",
+      "image_hash": "aac7a9419abf9558a31092eda2228673cd536454b2dbb76d1efd5d476bb3e2a2",
+      "uri": "at://did:plc:rt3iouw4aulgxopixuk32qbx/app.bsky.feed.post/3n4tjzgx4ny2q",
+      "cid": "bafyreihlakl7fr6ke2q7zzutxqutcjuiof5akz5wjlsotsqmsfr3gcmjpu",
+      "post_url": "https://bsky.app/profile/dusalecuador.bsky.social/post/3n4tjzgx4ny2q",
+      "published_at": "2026-12-17T03:29:13.749145+00:00",
+      "source_type": "fxtwitter",
+      "source_file": "https://pbs.twimg.com/media/HZsfrMGXoAAhcWN.jpg?name=orig",
+      "source_author": "PresidenteKast",
+      "source_tweet_url": "",
+      "source_tweet_id": "2133333699681034497",
+      "fallback_activated": false,
+      "decision_mode": "exploitation",
+      "learning_phase": "Fase 3: Equilibrio Generativo",
+      "generation_method": "verbatim_extract",
+      "is_markov": false,
+      "phrase_text": "Es curioso: Winston no sólo parecía haber perdido la facultad de expr esarse, sino haber olvidado de qué iba a ocuparse.",
+      "lines_count": 2,
+      "text_position": "top_and_bottom",
+      "aspect_ratio": 1.5,
+      "approx_luminosity": 87.78,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "score": 0.0
     }
   ],
   "used_phrase_hashes": [
@@ -4186,7 +4214,8 @@
     "37622ca02cd8b71bebc3a2a7c637e00c480f27c298fd322fc8c2ef4ef6ccae2d",
     "7c331348fafb0cce9ae4674375bc1972a658ced6eed6ed9f7eda16250f32cb53",
     "5d43b80e85ef1609e88e7984e15ba940fd289a6ef114e33dab3df8c9b8b410a9",
-    "68e595bf99511819cd7b5909b30dbf54650e7adeb25cf037bf15e5e4c5944d90"
+    "68e595bf99511819cd7b5909b30dbf54650e7adeb25cf037bf15e5e4c5944d90",
+    "ec14123ee8e129decc8971a8f9527b0bc2ff887b17d6cd03a47d472b8f5d33f5"
   ],
   "used_image_hashes": [
     "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
@@ -4287,7 +4316,8 @@
     "db694fdd62b8e9a5cb36fb6ad818a5c8061f86c38eb96fa979acf8245d04fbc2",
     "d2a1f25d6e42b8761f492c66df7807fc992146ef13ca36f68a368b1230a02ebe",
     "c603d756b77e56e75d04339f3f5228b0c83a017cc3d22ef5b7fca6926b498646",
-    "816e98bede90441b03d428c8243b10857f836f44378e9234dec743fe038e440d"
+    "816e98bede90441b03d428c8243b10857f836f44378e9234dec743fe038e440d",
+    "aac7a9419abf9558a31092eda2228673cd536454b2dbb76d1efd5d476bb3e2a2"
   ],
   "last_metrics_refresh": "2026-12-16T15:51:29.442553+00:00"
 }
