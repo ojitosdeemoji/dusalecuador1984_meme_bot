@@ -4073,6 +4073,34 @@
       "quotes": 0,
       "score": 0.0,
       "metrics_updated_at": "2026-12-17T11:29:45.061840+00:00"
+    },
+    {
+      "phrase_hash": "1c933ac1987b317e808f80318df49097ff5b3bc7fb8c29b3e40dd516409747ef",
+      "image_hash": "b651a836ad6018aa7778aee8d5d70457378d5158504d67b9f36256383ba13c2b",
+      "uri": "at://did:plc:rt3iouw4aulgxopixuk32qbx/app.bsky.feed.post/3n4uynq7rnk2d",
+      "cid": "bafyreicyhrh4u66fpegetitjfuu42ex5lrk6wv3ngg43waobffclemfpmq",
+      "post_url": "https://bsky.app/profile/dusalecuador.bsky.social/post/3n4uynq7rnk2d",
+      "published_at": "2026-12-17T17:23:46.545037+00:00",
+      "source_type": "fxtwitter",
+      "source_file": "https://pbs.twimg.com/media/HZM8xTpXEAE0piO.jpg?name=orig",
+      "source_author": "voceriagobierno",
+      "source_tweet_url": "",
+      "source_tweet_id": "2131113873948516752",
+      "fallback_activated": false,
+      "decision_mode": "exploration",
+      "learning_phase": "Fase 3: Equilibrio Generativo",
+      "generation_method": "verbatim_extract",
+      "is_markov": false,
+      "phrase_text": "El hecho mismo de expresarse por escrito, creía él, le sería muy fácil.",
+      "lines_count": 2,
+      "text_position": "top_and_bottom",
+      "aspect_ratio": 0.8,
+      "approx_luminosity": 128.86,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "score": 0.0
     }
   ],
   "used_phrase_hashes": [
@@ -4216,7 +4244,8 @@
     "7c331348fafb0cce9ae4674375bc1972a658ced6eed6ed9f7eda16250f32cb53",
     "5d43b80e85ef1609e88e7984e15ba940fd289a6ef114e33dab3df8c9b8b410a9",
     "68e595bf99511819cd7b5909b30dbf54650e7adeb25cf037bf15e5e4c5944d90",
-    "ec14123ee8e129decc8971a8f9527b0bc2ff887b17d6cd03a47d472b8f5d33f5"
+    "ec14123ee8e129decc8971a8f9527b0bc2ff887b17d6cd03a47d472b8f5d33f5",
+    "1c933ac1987b317e808f80318df49097ff5b3bc7fb8c29b3e40dd516409747ef"
   ],
   "used_image_hashes": [
     "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
@@ -4318,7 +4347,8 @@
     "d2a1f25d6e42b8761f492c66df7807fc992146ef13ca36f68a368b1230a02ebe",
     "c603d756b77e56e75d04339f3f5228b0c83a017cc3d22ef5b7fca6926b498646",
     "816e98bede90441b03d428c8243b10857f836f44378e9234dec743fe038e440d",
-    "aac7a9419abf9558a31092eda2228673cd536454b2dbb76d1efd5d476bb3e2a2"
+    "aac7a9419abf9558a31092eda2228673cd536454b2dbb76d1efd5d476bb3e2a2",
+    "b651a836ad6018aa7778aee8d5d70457378d5158504d67b9f36256383ba13c2b"
   ],
   "last_metrics_refresh": "2026-12-17T11:29:45.061840+00:00"
 }
