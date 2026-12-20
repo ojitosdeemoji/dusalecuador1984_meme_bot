@@ -4131,6 +4131,34 @@
       "quotes": 0,
       "score": 0.0,
       "metrics_updated_at": "2026-12-20T10:37:46.965998+00:00"
+    },
+    {
+      "phrase_hash": "8f4924eb0e21116ccf8ad050cf1a2e73947c33fef1cb62c318eeed7645504ab1",
+      "image_hash": "a8613fd519e37c42f344e387a9ef0af9f3a01426c8f295610fc0ec4ab06d871f",
+      "uri": "at://did:plc:rt3iouw4aulgxopixuk32qbx/app.bsky.feed.post/3n54vdkvmjb2q",
+      "cid": "bafyreib6246riny7wn6y52p4xjlfb6lb2cozqtey5sc7eiwnu7nyi6znli",
+      "post_url": "https://bsky.app/profile/dusalecuador.bsky.social/post/3n54vdkvmjb2q",
+      "published_at": "2026-12-20T20:45:42.104106+00:00",
+      "source_type": "fxtwitter",
+      "source_file": "https://pbs.twimg.com/media/HZ54QetXYAAeI1v.jpg?name=orig",
+      "source_author": "voceriagobierno",
+      "source_tweet_url": "",
+      "source_tweet_id": "2134275504479813929",
+      "fallback_activated": false,
+      "decision_mode": "exploitation",
+      "learning_phase": "Fase 3: Equilibrio Generativo",
+      "generation_method": "verbatim_extract",
+      "is_markov": false,
+      "phrase_text": "Sin embargo, en este momento hasta el monólogo se le había secado.",
+      "lines_count": 2,
+      "text_position": "top_and_bottom",
+      "aspect_ratio": 0.8,
+      "approx_luminosity": 182.32,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "score": 0.0
     }
   ],
   "used_phrase_hashes": [
@@ -4276,7 +4304,8 @@
     "68e595bf99511819cd7b5909b30dbf54650e7adeb25cf037bf15e5e4c5944d90",
     "ec14123ee8e129decc8971a8f9527b0bc2ff887b17d6cd03a47d472b8f5d33f5",
     "1c933ac1987b317e808f80318df49097ff5b3bc7fb8c29b3e40dd516409747ef",
-    "07fdb47d52839a8cfa29e89c5e306f02f8b754fb6132c221f8aea2a2922cdee1"
+    "07fdb47d52839a8cfa29e89c5e306f02f8b754fb6132c221f8aea2a2922cdee1",
+    "8f4924eb0e21116ccf8ad050cf1a2e73947c33fef1cb62c318eeed7645504ab1"
   ],
   "used_image_hashes": [
     "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
@@ -4380,7 +4409,8 @@
     "816e98bede90441b03d428c8243b10857f836f44378e9234dec743fe038e440d",
     "aac7a9419abf9558a31092eda2228673cd536454b2dbb76d1efd5d476bb3e2a2",
     "b651a836ad6018aa7778aee8d5d70457378d5158504d67b9f36256383ba13c2b",
-    "77f4a14f2d4807f7b0d28c119ac0a4329beff03601a6db1966a7ddd25b238860"
+    "77f4a14f2d4807f7b0d28c119ac0a4329beff03601a6db1966a7ddd25b238860",
+    "a8613fd519e37c42f344e387a9ef0af9f3a01426c8f295610fc0ec4ab06d871f"
   ],
   "last_metrics_refresh": "2026-12-20T10:37:46.965998+00:00"
 }
