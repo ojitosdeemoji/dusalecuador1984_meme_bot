@@ -4189,6 +4189,34 @@
       "quotes": 0,
       "score": 0.0,
       "metrics_updated_at": "2026-12-24T12:11:41.986266+00:00"
+    },
+    {
+      "phrase_hash": "b7eb214b8cdf26a9419c89d83816a1672bb161014f6f5c197a36667764d50f3b",
+      "image_hash": "9ca953197ed3d13c80aff5d5c5a6eaafae798191b048c28d44aabde0471179c0",
+      "uri": "at://did:plc:rt3iouw4aulgxopixuk32qbx/app.bsky.feed.post/3n5hn2y5mrs2a",
+      "cid": "bafyreifdodpkna5xgweaispc5p67iv36qeb452hco765flx3tqcax2kxha",
+      "post_url": "https://bsky.app/profile/dusalecuador.bsky.social/post/3n5hn2y5mrs2a",
+      "published_at": "2026-12-25T03:17:01.178722+00:00",
+      "source_type": "fxtwitter",
+      "source_file": "https://pbs.twimg.com/media/HaUQSnhWwAAfTuH.jpg?name=orig",
+      "source_author": "GobiernodeChile",
+      "source_tweet_url": "",
+      "source_tweet_id": "2136131526647550090",
+      "fallback_activated": false,
+      "decision_mode": "exploration",
+      "learning_phase": "Fase 3: Equilibrio Generativo",
+      "generation_method": "markov_chain",
+      "is_markov": true,
+      "phrase_text": "Además, para ser eficaces había que hacer hasta el día interrogándole, nada sacarí a.",
+      "lines_count": 2,
+      "text_position": "top_and_bottom",
+      "aspect_ratio": 0.8,
+      "approx_luminosity": 65.27,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "score": 0.0
     }
   ],
   "used_phrase_hashes": [
@@ -4336,7 +4364,8 @@
     "1c933ac1987b317e808f80318df49097ff5b3bc7fb8c29b3e40dd516409747ef",
     "07fdb47d52839a8cfa29e89c5e306f02f8b754fb6132c221f8aea2a2922cdee1",
     "8f4924eb0e21116ccf8ad050cf1a2e73947c33fef1cb62c318eeed7645504ab1",
-    "57b95f8565150dffc05e7c6af34f145a8d13b77ff06f89471d94fd6e24ae1051"
+    "57b95f8565150dffc05e7c6af34f145a8d13b77ff06f89471d94fd6e24ae1051",
+    "b7eb214b8cdf26a9419c89d83816a1672bb161014f6f5c197a36667764d50f3b"
   ],
   "used_image_hashes": [
     "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
@@ -4442,7 +4471,8 @@
     "b651a836ad6018aa7778aee8d5d70457378d5158504d67b9f36256383ba13c2b",
     "77f4a14f2d4807f7b0d28c119ac0a4329beff03601a6db1966a7ddd25b238860",
     "a8613fd519e37c42f344e387a9ef0af9f3a01426c8f295610fc0ec4ab06d871f",
-    "fda411d0cf3939cb0b5855b11cb3e0754ebbb9fc25db9cf81877c8f904c8e624"
+    "fda411d0cf3939cb0b5855b11cb3e0754ebbb9fc25db9cf81877c8f904c8e624",
+    "9ca953197ed3d13c80aff5d5c5a6eaafae798191b048c28d44aabde0471179c0"
   ],
   "last_metrics_refresh": "2026-12-24T12:11:41.986266+00:00"
 }
