@@ -4218,6 +4218,34 @@
       "quotes": 0,
       "score": 0.0,
       "metrics_updated_at": "2026-12-25T11:59:14.125952+00:00"
+    },
+    {
+      "phrase_hash": "271f8d80478146844a9e0a6b0727ac57db67bb34c8a8adaf9602a61979e5d655",
+      "image_hash": "cbd33d0037d90e8d4d5c2866bb009058d7c6f33ea102b30083daf4f829a08d13",
+      "uri": "at://did:plc:rt3iouw4aulgxopixuk32qbx/app.bsky.feed.post/3n5k5ijvdng2m",
+      "cid": "bafyreid2wxd5ojy6zve5ceksggxldjz5bsoigb4ifpa52luojcoz27u7v4",
+      "post_url": "https://bsky.app/profile/dusalecuador.bsky.social/post/3n5k5ijvdng2m",
+      "published_at": "2026-12-26T03:16:15.979870+00:00",
+      "source_type": "fxtwitter",
+      "source_file": "https://pbs.twimg.com/media/HC15NNUXEAAwtp4.jpg?name=orig",
+      "source_author": "joseantoniokast",
+      "source_tweet_url": "",
+      "source_tweet_id": "2030412330295869811",
+      "fallback_activated": false,
+      "decision_mode": "exploitation",
+      "learning_phase": "Fase 3: Equilibrio Generativo",
+      "generation_method": "verbatim_extract",
+      "is_markov": false,
+      "phrase_text": "Además, sus varices habían empezado a escocerle insopo rtablemente.",
+      "lines_count": 2,
+      "text_position": "top_and_bottom",
+      "aspect_ratio": 1.5,
+      "approx_luminosity": 150.11,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "score": 0.0
     }
   ],
   "used_phrase_hashes": [
@@ -4366,7 +4394,8 @@
     "07fdb47d52839a8cfa29e89c5e306f02f8b754fb6132c221f8aea2a2922cdee1",
     "8f4924eb0e21116ccf8ad050cf1a2e73947c33fef1cb62c318eeed7645504ab1",
     "57b95f8565150dffc05e7c6af34f145a8d13b77ff06f89471d94fd6e24ae1051",
-    "b7eb214b8cdf26a9419c89d83816a1672bb161014f6f5c197a36667764d50f3b"
+    "b7eb214b8cdf26a9419c89d83816a1672bb161014f6f5c197a36667764d50f3b",
+    "271f8d80478146844a9e0a6b0727ac57db67bb34c8a8adaf9602a61979e5d655"
   ],
   "used_image_hashes": [
     "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
@@ -4473,7 +4502,8 @@
     "77f4a14f2d4807f7b0d28c119ac0a4329beff03601a6db1966a7ddd25b238860",
     "a8613fd519e37c42f344e387a9ef0af9f3a01426c8f295610fc0ec4ab06d871f",
     "fda411d0cf3939cb0b5855b11cb3e0754ebbb9fc25db9cf81877c8f904c8e624",
-    "9ca953197ed3d13c80aff5d5c5a6eaafae798191b048c28d44aabde0471179c0"
+    "9ca953197ed3d13c80aff5d5c5a6eaafae798191b048c28d44aabde0471179c0",
+    "cbd33d0037d90e8d4d5c2866bb009058d7c6f33ea102b30083daf4f829a08d13"
   ],
   "last_metrics_refresh": "2026-12-25T11:59:14.125952+00:00"
 }
