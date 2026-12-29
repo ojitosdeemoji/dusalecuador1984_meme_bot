@@ -4276,6 +4276,34 @@
       "quotes": 0,
       "score": 0.0,
       "metrics_updated_at": "2026-12-28T13:58:10.757188+00:00"
+    },
+    {
+      "phrase_hash": "6958cb8b1b0d7dfd108fe2ae778aa7dabdfc5df7f28cc578479458706a4b0d95",
+      "image_hash": "5243546b9925a719732832ae4935cf6df31f88e2fe2441b1c12a33f4b73174e0",
+      "uri": "at://did:plc:rt3iouw4aulgxopixuk32qbx/app.bsky.feed.post/3n5rtvh5z3b2o",
+      "cid": "bafyreieufsranby7tp6va2rwarhtt6ukdm6kyxyxai2pbnxjtd652fivvy",
+      "post_url": "https://bsky.app/profile/dusalecuador.bsky.social/post/3n5rtvh5z3b2o",
+      "published_at": "2026-12-29T04:45:49.540928+00:00",
+      "source_type": "fxtwitter",
+      "source_file": "https://pbs.twimg.com/media/HCnLsOgWkAAKtRf.jpg?name=orig",
+      "source_author": "joseantoniokast",
+      "source_tweet_url": "",
+      "source_tweet_id": "2029385222676963641",
+      "fallback_activated": false,
+      "decision_mode": "exploitation",
+      "learning_phase": "Fase 3: Equilibrio Generativo",
+      "generation_method": "verbatim_extract",
+      "is_markov": false,
+      "phrase_text": "No se atrevía a rascarse porque siempre que lo hacía se le inflamaba aquello.",
+      "lines_count": 2,
+      "text_position": "top_and_bottom",
+      "aspect_ratio": 1.5,
+      "approx_luminosity": 126.71,
+      "likes": 0,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0,
+      "score": 0.0
     }
   ],
   "used_phrase_hashes": [
@@ -4426,7 +4454,8 @@
     "57b95f8565150dffc05e7c6af34f145a8d13b77ff06f89471d94fd6e24ae1051",
     "b7eb214b8cdf26a9419c89d83816a1672bb161014f6f5c197a36667764d50f3b",
     "271f8d80478146844a9e0a6b0727ac57db67bb34c8a8adaf9602a61979e5d655",
-    "5d59b01df4a6fac6adca2f168b070bfa5ec561b650af204f7bd22583f9a7e40d"
+    "5d59b01df4a6fac6adca2f168b070bfa5ec561b650af204f7bd22583f9a7e40d",
+    "6958cb8b1b0d7dfd108fe2ae778aa7dabdfc5df7f28cc578479458706a4b0d95"
   ],
   "used_image_hashes": [
     "82b980063ff401b74284b829110bd33f8479618657441bfcc6445d785a3401a3",
@@ -4535,7 +4564,8 @@
     "fda411d0cf3939cb0b5855b11cb3e0754ebbb9fc25db9cf81877c8f904c8e624",
     "9ca953197ed3d13c80aff5d5c5a6eaafae798191b048c28d44aabde0471179c0",
     "cbd33d0037d90e8d4d5c2866bb009058d7c6f33ea102b30083daf4f829a08d13",
-    "674810344bf2ab962e01eb5a9ada9c3c862bf1def261d654a631269036c94efa"
+    "674810344bf2ab962e01eb5a9ada9c3c862bf1def261d654a631269036c94efa",
+    "5243546b9925a719732832ae4935cf6df31f88e2fe2441b1c12a33f4b73174e0"
   ],
   "last_metrics_refresh": "2026-12-28T13:58:10.757188+00:00"
 }
